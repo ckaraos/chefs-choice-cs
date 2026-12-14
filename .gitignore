@@ -1,0 +1,8 @@
+# macOS-bestanden
+.DS_Store
+
+# Vertrouwelijke instellingen
+.env
+
+# IDE-instellingen
+.idea/
